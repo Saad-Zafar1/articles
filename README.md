@@ -2,6 +2,12 @@
 
 ## Securing the Agentic Era
 
+### 02 · [Same Name, Different Tool? What an MCP Allowlist Can Miss](securing-the-agentic-era/02-same-name-different-tool/)
+
+Six synthetic MCP tool entries show how reviewers can distinguish a reordered catalog entry from a change in what a tool claims to do.
+
+[Run the Python comparison](securing-the-agentic-era/02-same-name-different-tool/verify.py)
+
 ### 01 · [When AI Agents Become Insider Threats](securing-the-agentic-era/01-when-ai-agents-become-insider-threats/)
 
 A support lead approves a $40 refund. The customer gets $80. How can a security team tell a harmless retry from a second payment?
