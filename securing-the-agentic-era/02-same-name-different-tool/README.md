@@ -20,7 +20,7 @@ Maybe the team changed the default audience. Maybe someone finally corrected mis
 
 ## Six versions of one tool
 
-I wanted to know how much context a reviewer could recover from a small catalog comparison. The [Python lab](https://github.com/Saad-Zafar1/articles/tree/main/securing-the-agentic-era/02-same-name-different-tool/verify.py) uses six synthetic entries from one assumed server and permission context. Each comparison starts from the same approved entry.
+I wanted to know how much context a reviewer could recover from a small catalog comparison. The [Python lab](https://github.com/Saad-Zafar1/articles/blob/main/securing-the-agentic-era/02-same-name-different-tool/verify.py) uses six synthetic entries from one assumed server and permission context. Each comparison starts from the same approved entry.
 
 The first check looks only at the name. The second compares JSON text as serialized by Python. The third compares parsed dictionaries and separates input schema changes from other differences.
 
